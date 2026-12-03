@@ -1,0 +1,224 @@
+
+.home {
+  text-align: center;
+  padding: 30px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.home h1 {
+  color: #333;
+  font-size: 35px;
+}
+
+.home p {
+  font-size: 18px;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.product {
+  width: 200px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px lightgray;
+}
+
+.product button {
+  padding: 10px 20px;
+  background-color: lightpink;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.product button:hover {
+  background-color: pink;
+}
+
+/* Search Box */
+.home input {
+  width: 250px;
+  padding: 12px;
+  border: 2px solid lightpink;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  margin: 20px;
+}
+
+/* Search Focus */
+.home input:focus {
+  border-color: deeppink;
+  box-shadow: 0 0 8px pink;
+}
+
+/* Search Placeholder */
+.home input::placeholder {
+  color: gray;
+}
+/* Add to Cart Button */
+.product button {
+  background-color: lightpink;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+/* Button Hover */
+.product button:hover {
+  background-color: hotpink;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Remove Button */
+.home button {
+  background-color: lightcoral;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.home button:hover {
+  background-color: red;
+}
+.store-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.products {
+  flex: 2;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.cart {
+  flex: 1;
+  background-color: #fff0f5;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px lightgray;
+  transition: 0.3s ease;
+  line-height: 1.8;
+}
+.cart h2 {
+  color: deeppink;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+.product-image{
+  width: 100%;
+  height: 150px;
+  margin-bottom:10px;
+  border-radius :10px; 
+  transition: 0.3s ease;
+  background-color: #fff0f5;
+  padding: 20px;
+  object-fit: cover;
+
+
+}
+.quantity {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+.quantity button {
+  width: 35px;
+  height: 30px;
+  background-color: lightpink;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.quantity span {
+  font-size: 18px;
+  font-weight: bold;
+}
+.home select {
+  padding: 12px;
+  margin: 10px;
+  border: 2px solid lightpink;
+  border-radius: 10px;
+  font-size: 16px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.home select:focus {
+  outline: none;
+  border-color: deeppink;
+}
+.orders {
+  margin: 30px auto;
+  padding: 20px;
+  width: 80%;
+  background-color: #f3e5f5;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px gray;
+  text-align: center;
+}
+
+.orders h2 {
+  color: purple;
+}
+
+.orders div {
+  background-color: white;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 8px;
+}
+.product p {
+  font-size: 14px;
+  color: #555;
+  margin: 8px 0;
+  line-height: 1.5;
+}
+.product {
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 8px 20px pink;
+}
+.product-image:hover {
+  transform: scale(1.08);
+}
+.cart:hover {
+  box-shadow: 0 8px 20px pink;
+  transform: translateY(-5px);
+}
+.cart h3 {
+  color: deeppink;
+  font-size: 22px;
+  margin-top: 15px;
+}
