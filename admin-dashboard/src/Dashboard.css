@@ -1,0 +1,506 @@
+.dashboard{
+    padding: 20px;
+    flex: 1;
+
+}
+.dashboard h1{
+    margin-bottom:25px ;
+
+}
+.cards {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.card{
+    width: 180px;
+    padding: 20px;
+    margin: 5px;
+    background-color:white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px gray;
+    text-align: center;
+}
+.card h3{
+    color: gold;
+}
+.card h2{
+    color: blue;
+}
+.card:hover{
+    transform: scale(1.10);
+    transition: 0.3s;
+    box-shadow: 0 6px 12px gray;
+    cursor: pointer;
+}
+.recent-orders{
+    margin-top: 40px;
+    background-color:white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px gray;
+    overflow-x: auto;
+}
+.recent-orders h2{
+    margin-bottom: 20px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 15px;
+    text-align:left;
+    border-bottom: 1px solid lightgrey;
+    
+}
+.recent-orders table th{
+    background-color: lightblue;
+}
+        
+.search {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.search input {
+    padding: 10px;
+    width: 250px;
+    height: 42px;
+    box-sizing: border-box;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px gray;
+}
+
+.search button {
+    padding: 10px 20px;
+    height: 42px;
+    box-sizing: border-box;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    
+}
+.search button:hover {
+    background-color: blue;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.Complete{
+    color: green;
+    font-weight: bold;
+
+}
+.pending{
+    color: red;
+    font-weight: bold;
+}
+.add-order {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.add-order input {
+    padding: 10px;
+    width: 250px;
+    height: 42px;
+    box-sizing: border-box;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px gray;
+}
+   
+
+.add-order button {
+    padding: 10px 20px;
+    height: 42px;
+    box-sizing: border-box;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.add-order button:hover {
+    background-color: darkgreen;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.edit-btn {
+    background-color: orange;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+.edit-btn:hover{
+    background-color: orange;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+
+.delete-btn {
+    background-color: red;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.delete-btn:hover{
+    background-color:red;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.add-users {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.add-users input {
+    padding: 10px;
+    width: 250px;
+    height: 42px;
+    box-sizing: border-box;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.add-users button {
+    background-color: purple;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.add-order,
+.add-users,
+.add-product {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0;
+}
+.add-product button {
+    background-color: orange;
+    color: white;
+    padding: 10px 10px;
+    height: 42px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.add-users button:hover {
+    background-color: darkmagenta;
+}
+
+.add-order button:hover {
+    background-color: darkgreen;
+}
+.add-product button:hover {
+    background-color: darkorange;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.complete-btn {
+    background-color: green;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+.complete-btn:hover{
+    background-color: green;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.status-summary {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px gray;
+}
+
+.status-summary h2 {
+    color: blue;
+    margin-bottom: 15px;
+}
+
+.status-summary p {
+    font-size: 18px;
+    margin: 10px;
+}
+
+/* User List and Product List */
+
+.user-list,
+.product-list {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px gray;
+}
+
+.user-list h2,
+.product-list h2 {
+    color: blue;
+    margin-bottom: 15px;
+}
+
+.user-list input,
+.product-list input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.user-list p,
+.product-list p {
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #fce4ec;
+    border-radius: 8px;
+}
+
+.user-list button,
+.product-list button {
+    padding: 7px 12px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.user-list button {
+    background-color: lightblue;
+}
+
+.product-list button {
+    background-color: lightgreen;
+}
+.dashboard > button {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+.dashboard input[placeholder="Search by date (DD/MM/YYYY)"],
+.dashboard select {
+    width: 220px;
+    padding: 12px;
+    border: 2px solid lightblue;
+    border-radius: 8px;
+    background-color: #f0f8ff;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.dashboard input[placeholder="Search by date (DD/MM/YYYY)"]:focus,
+.dashboard select:focus {
+    border-color: blue;
+    box-shadow: 0 0 5px lightblue;
+}
+.progress-container {
+    width: 100%;
+    height: 20px;
+    background-color: lightgray;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: green;
+    border-radius: 10px;
+    transition: width 0.5s;
+}
+.dashboard.dark {
+    background-color: #1e1e1e;
+    color: white;
+    min-height: 100vh;
+}
+
+.dashboard.dark .card,
+.dashboard.dark .status-summary,
+.dashboard.dark .recent-orders,
+.dashboard.dark .user-list,
+.dashboard.dark .product-list,
+.dashboard.dark .settings {
+    background-color: #333;
+    color: white;
+}
+
+.dashboard.dark table th {
+    background-color: #555;
+    color: white;
+}
+
+.dashboard.dark table td {
+    color: white;
+}
+.dashboard.dark input,
+.dashboard.dark select {
+    background-color: #444;
+    color: white;
+    border: 1px solid #777;
+}
+
+.dashboard.dark input::placeholder {
+    color: lightgray;
+}
+
+.dashboard.dark button {
+    color: white;
+}
+
+.download-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.download-btn:hover {
+    background-color: #388E3C;
+    transform: scale(1.05);
+    transition: 0.3s;
+} 
+.print-btn {
+    background-color: blue !important;
+    color: white !important;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+@media print {
+    .Sidebar {
+        display: none !important;
+    }
+
+    button:not(.print-btn),
+    input,
+    select {
+        display: none !important;
+    }
+
+    button.print-btn {
+    display: inline-block !important;
+    background-color: blue !important;
+    color: white !important;
+    border: none !important;
+    padding: 10px 20px !important;
+    border-radius: 5px !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
+    
+
+    body,
+    .dashboard {
+        background: white !important;
+        color: black !important;
+    }
+
+    .recent-orders {
+        width: 100%;
+        box-shadow: none;
+        background: white !important;
+        color: black !important;
+    }
+
+    .recent-orders th,
+    .recent-orders td {
+        color: black !important;
+        border: 1px solid black;
+    }
+}
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .dashboard {
+        padding: 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+ .dashboard h1 {
+    font-size: 24px;
+}
+
+    
+
+    .cards {
+         display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+    .card {
+        width: 100%;
+    box-sizing: border-box;
+    }
+    .search {
+    flex-direction: column;
+    align-items: stretch;
+}
+.recent-orders {
+    overflow-x: auto;
+    padding: 10px;
+}
+
+.recent-orders table {
+    min-width: 600px;
+}
+
+.recent-orders th,
+.recent-orders td {
+    padding: 8px;
+    font-size: 13px;
+}
+
+.search input,
+.search button,
+.add-order input,
+.add-order button,
+.add-users input,
+.add-users button,
+.add-product input,
+.add-product button {
+    width: 100%;
+    box-sizing: border-box;
+}
+}

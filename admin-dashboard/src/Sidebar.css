@@ -1,0 +1,25 @@
+.Sidebar{
+    width:220px;
+    height: 100vh;
+    background-color:blue;
+    color:white;
+    padding: 20px;
+}
+.Sidebar h2{
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+.Sidebar ul{
+    list-style: none;
+    padding: 0;
+
+}
+.Sidebar li{
+    padding: 15px;
+    cursor:pointer;
+}
+.Sidebar li:hover{
+    background-color: azure;
+    border-radius: 8px;
+}
