@@ -4,6 +4,9 @@ const mysql = require("mysql2");
 const cors = require("cors");
 const bcrypt = require("bcrypt");
 require("dotenv").config();
+const fs = require("fs");
+const path = require("path");
+
 
 const app = express();
 
@@ -11,11 +14,13 @@ app.use(cors());
 app.use(express.json());
 const db = mysql.createConnection({
     host: process.env.DB_HOST,
+    port: 4000,
     user: process.env.DB_USER,
     password: process.env.DB_PASSWORD,
     database: process.env.DB_NAME,
-    ssl: false,
-    allowPublicKeyRetrieval: true
+    ssl: {
+        ca: fs.readFileSync(path.join(__dirname, "ca.pem"))
+    }
 });
 db.connect((err) => {
     if (err) {
